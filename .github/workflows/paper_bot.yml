@@ -1,0 +1,36 @@
+name: paper-bot
+on:
+  schedule:
+    - cron: "10 1 * * *"    # 10:10 Japan time
+    - cron: "10 13 * * *"   # 22:10 Japan time
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: paper-bot
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ccxt pandas numpy
+      - name: run paper bot
+        run: python paper_bot.py
+      - name: health check
+        if: always()
+        continue-on-error: true
+        run: python paper_bot.py --health
+      - name: save state, trades and logs
+        if: always()
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "paper bot run $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+
