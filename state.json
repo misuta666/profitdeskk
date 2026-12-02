@@ -1,0 +1,11 @@
+{
+ "cash": 10000,
+ "high": 10000,
+ "day": "2026-12-02",
+ "day_start_equity": 10000,
+ "positions": [],
+ "last_run": "2026-12-02T08:58:23.191621+00:00",
+ "last_daily": "2026-12-02",
+ "killed": false,
+ "entries_blocked_day": null
+}
