@@ -1,0 +1,1 @@
+trade_id,strategy,mode,market,side,entry_time,entry_price,size,stop,target,exit_time,exit_price,fees,funding,slippage,pnl,r_multiple,setup_score,regime,backtest_id,backtest_expected_r,notes

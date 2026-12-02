@@ -1,0 +1,68 @@
+{
+ "mode": "PAPER",
+ "capital": 10000,
+ "risk_per_trade": 0.01,
+ "daily_loss_limit": 0.03,
+ "kill_switch_dd": 0.15,
+ "max_leverage": 2.0,
+ "max_open": 3,
+ "allow_short": true,
+ "fee": 0.0005,
+ "slippage": 0.0003,
+ "funding_8h_long": 0.0001,
+ "blackout_minutes": 30,
+ "min_notional": 5.0,
+ "min_trades_for_verdict": 30,
+ "exchange": "okx",
+ "coins": [
+  "BTC",
+  "ETH",
+  "SOL",
+  "XRP",
+  "DOGE",
+  "ADA",
+  "LINK",
+  "LTC",
+  "NEAR",
+  "UNI",
+  "FIL"
+ ],
+ "approved": [],
+ "shadow": [
+  "T13",
+  "T15",
+  "T1"
+ ],
+ "shadow_enabled": true,
+ "_note": "approved must stay empty until a strategy passes all 7 gates and scores 8+. shadow_enabled=true runs the 5/7-gate candidates in PAPER only, labelled SHADOW, to collect evidence.",
+ "strategies": {
+  "T13": {
+   "name": "squeeze_breakout",
+   "q": 0.2,
+   "stop_mult": 3.0,
+   "trailing": true,
+   "max_hold": null,
+   "backtest_id": "BT-040",
+   "expected_r": 0.133
+  },
+  "T15": {
+   "name": "post_spike_drift",
+   "mult": 2.0,
+   "stop_mult": 3.0,
+   "trailing": false,
+   "max_hold": 2,
+   "backtest_id": "BT-042",
+   "expected_r": 0.024
+  },
+  "T1": {
+   "name": "long_daily_breakout",
+   "N": 100,
+   "stop_mult": 3.0,
+   "trailing": true,
+   "max_hold": null,
+   "backtest_id": "BT-027",
+   "expected_r": 0.264
+  }
+ },
+ "heartbeat_max_minutes": 780
+}
