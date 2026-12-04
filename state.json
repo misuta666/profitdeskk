@@ -1,6 +1,6 @@
 {
  "cash": 10000,
- "high": 10000,
+ "high": 10002.676098,
  "day": "2026-12-04",
  "day_start_equity": 10000,
  "positions": [
@@ -18,7 +18,7 @@
    "trailing": true,
    "max_hold": null,
    "bars_held": 0,
-   "next_check": "2026-12-04T00:00:00+00:00",
+   "next_check": "2026-12-04T14:00:00+00:00",
    "regime": "bear"
   },
   {
@@ -35,7 +35,7 @@
    "trailing": false,
    "max_hold": 2,
    "bars_held": 0,
-   "next_check": "2026-12-04T00:00:00+00:00",
+   "next_check": "2026-12-04T14:00:00+00:00",
    "regime": "bear"
   },
   {
@@ -52,11 +52,11 @@
    "trailing": false,
    "max_hold": 2,
    "bars_held": 0,
-   "next_check": "2026-12-04T00:00:00+00:00",
+   "next_check": "2026-12-04T14:00:00+00:00",
    "regime": "bear"
   }
  ],
- "last_run": "2026-12-04T03:04:03.491599+00:00",
+ "last_run": "2026-12-04T14:26:38.766930+00:00",
  "last_daily": "2026-12-04",
  "killed": false,
  "entries_blocked_day": null
