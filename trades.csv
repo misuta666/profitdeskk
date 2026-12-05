@@ -1,1 +1,2 @@
 trade_id,strategy,mode,market,side,entry_time,entry_price,size,stop,target,exit_time,exit_price,fees,funding,slippage,pnl,r_multiple,setup_score,regime,backtest_id,backtest_expected_r,notes
+T13-NEAR-2026120400,T13,PAPER,NEAR-USDT-PERP,LONG,2026-12-04T00:00:00+00:00,3.487,109.7,2.57585714,,2026-12-05T12:00:00+00:00,2.57585714,0.3325,0.1721,0.1995,-100.6566,-1.007,,bear,BT-040,0.133,"SHADOW (not approved, 5/7 gates) stop"
