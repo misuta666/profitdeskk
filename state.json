@@ -1,46 +1,11 @@
 {
- "cash": 10079.498038609572,
+ "cash": 10008.429945757573,
  "high": 10099.451830973572,
- "day": "2026-12-07",
- "day_start_equity": 10015.806642109572,
- "positions": [
-  {
-   "id": "T15-BTC-2026120600",
-   "strat": "T15",
-   "coin": "BTC",
-   "side": -1,
-   "entry_t": "2026-12-06T00:00:00+00:00",
-   "entry_px": 43056.7,
-   "size": 0.008515,
-   "dist": 11836.60714285714,
-   "stop": 54893.307142857135,
-   "stop0": 54893.307142857135,
-   "trailing": false,
-   "max_hold": 2,
-   "bars_held": 1,
-   "next_check": "2026-12-07T14:00:00+00:00",
-   "regime": "bear"
-  },
-  {
-   "id": "T15-ETH-2026120600",
-   "strat": "T15",
-   "coin": "ETH",
-   "side": -1,
-   "entry_t": "2026-12-06T00:00:00+00:00",
-   "entry_px": 1328.83,
-   "size": 0.29,
-   "dist": 339.9707142857144,
-   "stop": 1668.8007142857143,
-   "stop0": 1668.8007142857143,
-   "trailing": false,
-   "max_hold": 2,
-   "bars_held": 1,
-   "next_check": "2026-12-07T14:00:00+00:00",
-   "regime": "bear"
-  }
- ],
- "last_run": "2026-12-07T14:31:14.782637+00:00",
- "last_daily": "2026-12-07",
+ "day": "2026-12-08",
+ "day_start_equity": 10018.302415609573,
+ "positions": [],
+ "last_run": "2026-12-08T02:26:32.657260+00:00",
+ "last_daily": "2026-12-08",
  "killed": false,
  "entries_blocked_day": null
 }
