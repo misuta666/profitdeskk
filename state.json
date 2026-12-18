@@ -1,11 +1,29 @@
 {
  "cash": 10008.429945757573,
  "high": 10099.451830973572,
- "day": "2026-12-17",
+ "day": "2026-12-18",
  "day_start_equity": 10008.429945757573,
- "positions": [],
- "last_run": "2026-12-17T14:01:38.858469+00:00",
- "last_daily": "2026-12-17",
+ "positions": [
+  {
+   "id": "T13-FIL-2026121800",
+   "strat": "T13",
+   "coin": "FIL",
+   "side": 1,
+   "entry_t": "2026-12-18T00:00:00+00:00",
+   "entry_px": 0.4313,
+   "size": 837.0,
+   "dist": 0.11944285714285718,
+   "stop": 0.31185714285714283,
+   "stop0": 0.31185714285714283,
+   "trailing": true,
+   "max_hold": null,
+   "bars_held": 0,
+   "next_check": "2026-12-18T00:00:00+00:00",
+   "regime": "bear"
+  }
+ ],
+ "last_run": "2026-12-18T01:56:05.685118+00:00",
+ "last_daily": "2026-12-18",
  "killed": false,
  "entries_blocked_day": null
 }
