@@ -18,7 +18,7 @@
    "trailing": true,
    "max_hold": null,
    "bars_held": 6,
-   "next_check": "2026-12-24T02:00:00+00:00",
+   "next_check": "2026-12-24T14:00:00+00:00",
    "regime": "bear"
   },
   {
@@ -35,11 +35,11 @@
    "trailing": true,
    "max_hold": null,
    "bars_held": 5,
-   "next_check": "2026-12-24T02:00:00+00:00",
+   "next_check": "2026-12-24T14:00:00+00:00",
    "regime": "bear"
   }
  ],
- "last_run": "2026-12-24T02:04:12.854035+00:00",
+ "last_run": "2026-12-24T14:03:48.766036+00:00",
  "last_daily": "2026-12-24",
  "killed": false,
  "entries_blocked_day": null
