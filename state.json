@@ -1,8 +1,8 @@
 {
  "cash": 10008.429945757573,
  "high": 10099.451830973572,
- "day": "2026-12-25",
- "day_start_equity": 10034.147545757573,
+ "day": "2026-12-26",
+ "day_start_equity": 10039.310545757571,
  "positions": [
   {
    "id": "T13-FIL-2026121800",
@@ -17,8 +17,8 @@
    "stop0": 0.31185714285714283,
    "trailing": true,
    "max_hold": null,
-   "bars_held": 7,
-   "next_check": "2026-12-25T13:00:00+00:00",
+   "bars_held": 8,
+   "next_check": "2026-12-26T01:00:00+00:00",
    "regime": "bear"
   },
   {
@@ -34,13 +34,13 @@
    "stop0": 3.5275000000000007,
    "trailing": true,
    "max_hold": null,
-   "bars_held": 6,
-   "next_check": "2026-12-25T13:00:00+00:00",
+   "bars_held": 7,
+   "next_check": "2026-12-26T01:00:00+00:00",
    "regime": "bear"
   }
  ],
- "last_run": "2026-12-25T13:56:45.385673+00:00",
- "last_daily": "2026-12-25",
+ "last_run": "2026-12-26T01:58:26.782571+00:00",
+ "last_daily": "2026-12-26",
  "killed": false,
  "entries_blocked_day": null
 }
