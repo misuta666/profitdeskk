@@ -1,8 +1,8 @@
 {
  "cash": 10008.429945757573,
  "high": 10099.451830973572,
- "day": "2026-12-28",
- "day_start_equity": 10026.043145757572,
+ "day": "2026-12-29",
+ "day_start_equity": 10044.285045757571,
  "positions": [
   {
    "id": "T13-FIL-2026121800",
@@ -17,8 +17,8 @@
    "stop0": 0.31185714285714283,
    "trailing": true,
    "max_hold": null,
-   "bars_held": 10,
-   "next_check": "2026-12-28T14:00:00+00:00",
+   "bars_held": 11,
+   "next_check": "2026-12-29T03:00:00+00:00",
    "regime": "bear"
   },
   {
@@ -30,17 +30,34 @@
    "entry_px": 4.357,
    "size": 121.0,
    "dist": 0.8294999999999997,
-   "stop": 3.7255000000000003,
+   "stop": 3.8055000000000003,
    "stop0": 3.5275000000000007,
    "trailing": true,
    "max_hold": null,
-   "bars_held": 9,
-   "next_check": "2026-12-28T14:00:00+00:00",
+   "bars_held": 10,
+   "next_check": "2026-12-29T03:00:00+00:00",
+   "regime": "bear"
+  },
+  {
+   "id": "T13-LTC-2026122900",
+   "strat": "T13",
+   "coin": "LTC",
+   "side": -1,
+   "entry_t": "2026-12-29T00:00:00+00:00",
+   "entry_px": 39.81,
+   "size": 15.6,
+   "dist": 6.405000000000003,
+   "stop": 46.215,
+   "stop0": 46.215,
+   "trailing": true,
+   "max_hold": null,
+   "bars_held": 0,
+   "next_check": "2026-12-29T00:00:00+00:00",
    "regime": "bear"
   }
  ],
- "last_run": "2026-12-28T14:13:02.159958+00:00",
- "last_daily": "2026-12-28",
+ "last_run": "2026-12-29T03:06:37.818679+00:00",
+ "last_daily": "2026-12-29",
  "killed": false,
  "entries_blocked_day": null
 }
